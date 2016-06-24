@@ -1,0 +1,1 @@
+[编辑器](http://www.williamlong.info/archives/4319.html)
